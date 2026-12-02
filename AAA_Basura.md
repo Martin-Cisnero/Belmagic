@@ -1,0 +1,2 @@
+# Belmagic
+eliminame
